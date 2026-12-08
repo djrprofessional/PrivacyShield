@@ -1,0 +1,2 @@
+# Example internal data privacy policy
+Owner: Privacy Lead (fictional). Collect only necessary customer data for documented purposes. Provide appropriate notices. Restrict access, verify identity before fulfilling rights requests, and record decisions. Escalate suspected misuse to the incident lead. Review annually and when processing changes. This template requires legal and operational review before adoption.

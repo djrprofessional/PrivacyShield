@@ -1,0 +1,4 @@
+risk_id,description,likelihood,impact,score,level,owner,treatment,status
+R01,Accidental export disclosure,4,5,20,High,IT Lead,Restrict access and review sharing,Proposed
+R02,Excess retention,3,3,9,Medium,Privacy Lead,Monthly deletion review,Proposed
+R03,Export modification,2,4,8,Medium,IT Lead,Verify trusted baseline,Proposed
